@@ -17,8 +17,15 @@ td {
   border: 1px solid #8A8A8A;
 }
 
-table.tournament-schedule td {
+table.tournament-schedule td.schedule-event {
   width: 140px;
+}
+table.tournament-schedule td.schedule-time {
+  width: 5em;
+}
+
+p.notice {
+  font-weight: bold;
 }
 
 p, table, ul, ol, dl {
@@ -202,7 +209,7 @@ table, ul, ol, dl, iframe {
   background-color: #3e1300;
   display: block;
   position: relative;
-  top: 0; left: 0; right: 0; bottom 0;
+  top: 0; left: 0; right: 0; bottom: 0;
 
   background-image: url('../img/pokaali.png');
   background-repeat:no-repeat;
