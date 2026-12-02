@@ -24,6 +24,16 @@ table.tournament-schedule td.schedule-time {
   width: 5em;
 }
 
+table.tournament-participants td {
+  width: auto;
+  padding: 0 3px;
+}
+table.tournament-participants td.participant-flag,
+table.tournament-participants td.payment-status {
+  text-align: center;
+}
+
+
 p.notice {
   font-weight: bold;
 }

@@ -171,9 +171,35 @@
 <!-- <section>
   <h3 class="fi-text">Ilmoittautuneet osallistujat</h3>
   <h3 class="en-text">Registered participants</h3>
-  <p>
-    tähän table, jossa kans EMA# ja maksustatus (viiva tai check)
-  </p>
+
+  <table class="tournament-participants">
+    <tr class="fi-text">
+      <th>Nimi</th>
+      <th>Maa</th>
+      <th>EMA-numero</th>
+      <th>Maksanut</th>
+    </tr>
+    <tr class="en-text">
+      <th>Name</th>
+      <th>Country</th>
+      <th>EMA number</th>
+      <th>Payment</th>
+    </tr>
+    // sample data, remove when making public
+    <tr>
+      <td>Matti Meikäläinen</td>
+      <td class="participant-flag">🇫🇮</td>
+      <td class="ema-number"></td>
+      <td class="payment-status">✅</td>
+    </tr>
+    <tr>
+      <td>Teemu Teekkari</td>
+      <td class="participant-flag">🇫🇮</td>
+      <td class="ema-number">14990000</td>
+      <td class="payment-status"></td>
+    </tr>
+  </table>
+
   <p>
     Total: 0/84.
     <span class="fi-text">Päivitetty</span><span class="en-text">Updated</span>
