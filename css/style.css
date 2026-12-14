@@ -24,6 +24,7 @@ table.tournament-schedule td.schedule-time {
   width: 5em;
 }
 
+table.tournament-participants th,
 table.tournament-participants td {
   width: auto;
   padding: 0 3px;
