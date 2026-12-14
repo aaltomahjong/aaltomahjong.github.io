@@ -33,6 +33,14 @@ table.tournament-participants td.payment-status {
   text-align: center;
 }
 
+table.tournament-participants td.ema-number {
+  font-variant-numeric: tabular-nums;
+}
+table.tournament-participants td.ema-number:empty::after {
+  padding: 0 1.5em;
+  content: "—";
+}
+
 
 p.notice {
   font-weight: bold;
