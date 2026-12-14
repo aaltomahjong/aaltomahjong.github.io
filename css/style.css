@@ -42,6 +42,14 @@ table.tournament-participants td.ema-number:empty::after {
   content: "—";
 }
 
+table.tournament-participants td.payment-status::after {
+  content: "—";
+}
+table.tournament-participants td.payment-status.paid::after {
+  content: "✅";
+}
+
+
 
 p.notice {
   font-weight: bold;
